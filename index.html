@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dental Radiography Quiz</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f7fb;
+        margin: 0;
+        padding: 20px;
+        color: #222;
+    }
+    .container {
+        max-width: 1000px;
+        margin: auto;
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+        text-align: center;
+        color: #1f4e79;
+    }
+    .question {
+        background: #f9fbff;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 10px;
+        border-left: 5px solid #1f4e79;
+    }
+    .question p {
+        font-weight: bold;
+    }
+    label {
+        display: block;
+        margin: 7px 0;
+        cursor: pointer;
+    }
+    select {
+        padding: 7px;
+        border-radius: 6px;
+        border: 1px solid #aaa;
+        margin-top: 5px;
+        width: 100%;
+        max-width: 420px;
+    }
+    button {
+        display: block;
+        margin: 25px auto;
+        padding: 12px 25px;
+        font-size: 18px;
+        background: #1f4e79;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #153957;
+    }
+    .correct {
+        background: #d8f8d8;
+        border-left-color: #28a745;
+    }
+    .wrong {
+        background: #ffdada;
+        border-left-color: #dc3545;
+    }
+    #result {
+        text-align: center;
+        font-size: 22px;
+        font-weight: bold;
+        color: #1f4e79;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Dental Radiography Quiz</h1>
+<h2>MCQs + Matching Questions</h2>
+
+<form id="quizForm">
+
+<div class="question" data-answer="B">
+<p>1. What is the primary purpose of dental radiography?</p>
+<label><input type="radio" name="q1" value="A"> A. Tooth whitening</label>
+<label><input type="radio" name="q1" value="B"> B. Detect pathology in teeth and supporting structures</label>
+<label><input type="radio" name="q1" value="C"> C. Measure blood pressure</label>
+<label><input type="radio" name="q1" value="D"> D. Evaluate vision</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>2. Which condition is detected using dental radiography?</p>
+<label><input type="radio" name="q2" value="A"> A. Diabetes</label>
+<label><input type="radio" name="q2" value="B"> B. Caries</label>
+<label><input type="radio" name="q2" value="C"> C. Hypertension</label>
+<label><input type="radio" name="q2" value="D"> D. Asthma</label>
+</div>
+
+<div class="question" data-answer="C">
+<p>3. Dental radiography helps identify anomalies in:</p>
+<label><input type="radio" name="q3" value="A"> A. Lungs</label>
+<label><input type="radio" name="q3" value="B"> B. Heart</label>
+<label><input type="radio" name="q3" value="C"> C. Maxilla and mandible</label>
+<label><input type="radio" name="q3" value="D"> D. Liver</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>4. Why is root length measurement important?</p>
+<label><input type="radio" name="q4" value="A"> A. Orthodontics only</label>
+<label><input type="radio" name="q4" value="B"> B. Endodontic therapy</label>
+<label><input type="radio" name="q4" value="C"> C. Surgery only</label>
+<label><input type="radio" name="q4" value="D"> D. Cosmetic dentistry</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>5. What type of foreign body is detected in dental radiographs?</p>
+<label><input type="radio" name="q5" value="A"> A. Radiolucent calculi</label>
+<label><input type="radio" name="q5" value="B"> B. Radio-opaque salivary calculi</label>
+<label><input type="radio" name="q5" value="C"> C. Soft tissue swelling</label>
+<label><input type="radio" name="q5" value="D"> D. Nerve damage</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>6. How many teeth are present in primary dentition?</p>
+<label><input type="radio" name="q6" value="A"> A. 16</label>
+<label><input type="radio" name="q6" value="B"> B. 20</label>
+<label><input type="radio" name="q6" value="C"> C. 28</label>
+<label><input type="radio" name="q6" value="D"> D. 32</label>
+</div>
+
+<div class="question" data-answer="D">
+<p>7. Permanent dentition consists of:</p>
+<label><input type="radio" name="q7" value="A"> A. 20 teeth</label>
+<label><input type="radio" name="q7" value="B"> B. 24 teeth</label>
+<label><input type="radio" name="q7" value="C"> C. 28 teeth</label>
+<label><input type="radio" name="q7" value="D"> D. 32 teeth</label>
+</div>
+
+<div class="question" data-answer="D">
+<p>8. How many teeth per quadrant in permanent dentition?</p>
+<label><input type="radio" name="q8" value="A"> A. 5</label>
+<label><input type="radio" name="q8" value="B"> B. 6</label>
+<label><input type="radio" name="q8" value="C"> C. 7</label>
+<label><input type="radio" name="q8" value="D"> D. 8</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>9. Which part of the tooth contains enamel?</p>
+<label><input type="radio" name="q9" value="A"> A. Root</label>
+<label><input type="radio" name="q9" value="B"> B. Crown</label>
+<label><input type="radio" name="q9" value="C"> C. Pulp</label>
+<label><input type="radio" name="q9" value="D"> D. Cementum</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>10. The periodontal ligament appears as:</p>
+<label><input type="radio" name="q10" value="A"> A. Radio-opaque line</label>
+<label><input type="radio" name="q10" value="B"> B. Radiolucent space</label>
+<label><input type="radio" name="q10" value="C"> C. Thick bone layer</label>
+<label><input type="radio" name="q10" value="D"> D. Soft tissue shadow</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>11. Width of periodontal ligament space is:</p>
+<label><input type="radio" name="q11" value="A"> A. 0.1–0.3 mm</label>
+<label><input type="radio" name="q11" value="B"> B. 0.4–1.9 mm</label>
+<label><input type="radio" name="q11" value="C"> C. 2–3 mm</label>
+<label><input type="radio" name="q11" value="D"> D. More than 5 mm</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>12. Lamina dura appears as:</p>
+<label><input type="radio" name="q12" value="A"> A. Radiolucent line</label>
+<label><input type="radio" name="q12" value="B"> B. Radio-opacity</label>
+<label><input type="radio" name="q12" value="C"> C. Air space</label>
+<label><input type="radio" name="q12" value="D"> D. Cartilage</label>
+</div>
+
+<div class="question" data-answer="C">
+<p>13. Incisors and canines usually have:</p>
+<label><input type="radio" name="q13" value="A"> A. 2 roots</label>
+<label><input type="radio" name="q13" value="B"> B. 3 roots</label>
+<label><input type="radio" name="q13" value="C"> C. Single root</label>
+<label><input type="radio" name="q13" value="D"> D. Variable roots</label>
+</div>
+
+<div class="question" data-answer="C">
+<p>14. Upper molars have:</p>
+<label><input type="radio" name="q14" value="A"> A. 1 root</label>
+<label><input type="radio" name="q14" value="B"> B. 2 roots</label>
+<label><input type="radio" name="q14" value="C"> C. 3 roots</label>
+<label><input type="radio" name="q14" value="D"> D. 4 roots</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>15. Lower molars have:</p>
+<label><input type="radio" name="q15" value="A"> A. 1 root</label>
+<label><input type="radio" name="q15" value="B"> B. 2 roots</label>
+<label><input type="radio" name="q15" value="C"> C. 3 roots</label>
+<label><input type="radio" name="q15" value="D"> D. Variable roots</label>
+</div>
+
+<div class="question" data-answer="C">
+<p>16. Third molars are:</p>
+<label><input type="radio" name="q16" value="A"> A. Always single-rooted</label>
+<label><input type="radio" name="q16" value="B"> B. Always absent</label>
+<label><input type="radio" name="q16" value="C"> C. Variable in number and complexity</label>
+<label><input type="radio" name="q16" value="D"> D. Always 2 roots</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>17. Which notation system is used worldwide?</p>
+<label><input type="radio" name="q17" value="A"> A. Palmer</label>
+<label><input type="radio" name="q17" value="B"> B. FDI</label>
+<label><input type="radio" name="q17" value="C"> C. Roman</label>
+<label><input type="radio" name="q17" value="D"> D. Alphabetical</label>
+</div>
+
+<div class="question" data-answer="C">
+<p>18. In FDI system, the first digit represents:</p>
+<label><input type="radio" name="q18" value="A"> A. Tooth number</label>
+<label><input type="radio" name="q18" value="B"> B. Root number</label>
+<label><input type="radio" name="q18" value="C"> C. Quadrant</label>
+<label><input type="radio" name="q18" value="D"> D. Surface</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>19. In FDI system, the second digit represents:</p>
+<label><input type="radio" name="q19" value="A"> A. Quadrant</label>
+<label><input type="radio" name="q19" value="B"> B. Tooth position</label>
+<label><input type="radio" name="q19" value="C"> C. Root type</label>
+<label><input type="radio" name="q19" value="D"> D. Age</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>20. What does “53” represent in FDI?</p>
+<label><input type="radio" name="q20" value="A"> A. Lower left molar</label>
+<label><input type="radio" name="q20" value="B"> B. Upper right deciduous canine</label>
+<label><input type="radio" name="q20" value="C"> C. Upper left incisor</label>
+<label><input type="radio" name="q20" value="D"> D. Lower right premolar</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>21. Which notation uses quadrant symbols?</p>
+<label><input type="radio" name="q21" value="A"> A. FDI</label>
+<label><input type="radio" name="q21" value="B"> B. Palmer</label>
+<label><input type="radio" name="q21" value="C"> C. Numeric</label>
+<label><input type="radio" name="q21" value="D"> D. Binary</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>22. Mesial surface is:</p>
+<label><input type="radio" name="q22" value="A"> A. Furthest from midline</label>
+<label><input type="radio" name="q22" value="B"> B. Closest to median plane</label>
+<label><input type="radio" name="q22" value="C"> C. On biting surface</label>
+<label><input type="radio" name="q22" value="D"> D. Facing tongue</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>23. Distal surface is:</p>
+<label><input type="radio" name="q23" value="A"> A. Toward midline</label>
+<label><input type="radio" name="q23" value="B"> B. Away from midline</label>
+<label><input type="radio" name="q23" value="C"> C. Toward lips</label>
+<label><input type="radio" name="q23" value="D"> D. Toward tongue</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>24. Buccal surface refers to:</p>
+<label><input type="radio" name="q24" value="A"> A. Inner surface</label>
+<label><input type="radio" name="q24" value="B"> B. Surface near cheeks</label>
+<label><input type="radio" name="q24" value="C"> C. Surface near tongue</label>
+<label><input type="radio" name="q24" value="D"> D. Biting surface</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>25. Labial surface refers to:</p>
+<label><input type="radio" name="q25" value="A"> A. Cheeks</label>
+<label><input type="radio" name="q25" value="B"> B. Lips</label>
+<label><input type="radio" name="q25" value="C"> C. Tongue</label>
+<label><input type="radio" name="q25" value="D"> D. Palate</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>26. Lingual surface is:</p>
+<label><input type="radio" name="q26" value="A"> A. Outer surface</label>
+<label><input type="radio" name="q26" value="B"> B. Inner surface near tongue</label>
+<label><input type="radio" name="q26" value="C"> C. Near lips</label>
+<label><input type="radio" name="q26" value="D"> D. Near cheeks</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>27. Palatal surface is found in:</p>
+<label><input type="radio" name="q27" value="A"> A. Mandible</label>
+<label><input type="radio" name="q27" value="B"> B. Maxilla</label>
+<label><input type="radio" name="q27" value="C"> C. Both jaws equally</label>
+<label><input type="radio" name="q27" value="D"> D. Only molars</label>
+</div>
+
+<div class="question" data-answer="C">
+<p>28. Occlusal surface is found on:</p>
+<label><input type="radio" name="q28" value="A"> A. Incisors</label>
+<label><input type="radio" name="q28" value="B"> B. Canines</label>
+<label><input type="radio" name="q28" value="C"> C. Premolars and molars</label>
+<label><input type="radio" name="q28" value="D"> D. Roots</label>
+</div>
+
+<div class="question" data-answer="A">
+<p>29. Incisal surface is:</p>
+<label><input type="radio" name="q29" value="A"> A. Biting edge of incisors</label>
+<label><input type="radio" name="q29" value="B"> B. Root surface</label>
+<label><input type="radio" name="q29" value="C"> C. Lingual surface</label>
+<label><input type="radio" name="q29" value="D"> D. Palatal surface</label>
+</div>
+
+<div class="question" data-answer="B">
+<p>30. Dental radiography is used in orthodontics to:</p>
+<label><input type="radio" name="q30" value="A"> A. Remove teeth</label>
+<label><input type="radio" name="q30" value="B"> B. Assess skeletal and soft tissues</label>
+<label><input type="radio" name="q30" value="C"> C. Measure blood flow</label>
+<label><input type="radio" name="q30" value="D"> D. Detect fractures only</label>
+</div>
+
+<h2>Matching Questions</h2>
+
+<div class="question match" data-answer="C">
+<p>31. Crown matches with:</p>
+<select name="q31">
+<option value="">Choose answer</option>
+<option value="A">A. Supports tooth in socket</option>
+<option value="B">B. Contains pulp canal</option>
+<option value="C">C. Covered by enamel</option>
+<option value="D">D. Dense bone lining socket</option>
+</select>
+</div>
+
+<div class="question match" data-answer="B">
+<p>32. Root matches with:</p>
+<select name="q32">
+<option value="">Choose answer</option>
+<option value="A">A. Supports tooth in socket</option>
+<option value="B">B. Contains pulp canal</option>
+<option value="C">C. Covered by enamel</option>
+<option value="D">D. Dense bone lining socket</option>
+</select>
+</div>
+
+<div class="question match" data-answer="A">
+<p>33. Periodontal ligament matches with:</p>
+<select name="q33">
+<option value="">Choose answer</option>
+<option value="A">A. Supports tooth in socket</option>
+<option value="B">B. Contains pulp canal</option>
+<option value="C">C. Covered by enamel</option>
+<option value="D">D. Dense bone lining socket</option>
+</select>
+</div>
+
+<div class="question match" data-answer="D">
+<p>34. Lamina dura matches with:</p>
+<select name="q34">
+<option value="">Choose answer</option>
+<option value="A">A. Supports tooth in socket</option>
+<option value="B">B. Contains pulp canal</option>
+<option value="C">C. Covered by enamel</option>
+<option value="D">D. Dense bone lining socket</option>
+</select>
+</div>
+
+<div class="question match" data-answer="C">
+<p>35. Incisors match with:</p>
+<select name="q35">
+<option value="">Choose answer</option>
+<option value="A">A. 3 roots</option>
+<option value="B">B. Variable roots</option>
+<option value="C">C. 1 root</option>
+<option value="D">D. 2 roots</option>
+</select>
+</div>
+
+<div class="question match" data-answer="A">
+<p>36. Upper molars match with:</p>
+<select name="q36">
+<option value="">Choose answer</option>
+<option value="A">A. 3 roots</option>
+<option value="B">B. Variable roots</option>
+<option value="C">C. 1 root</option>
+<option value="D">D. 2 roots</option>
+</select>
+</div>
+
+<div class="question match" data-answer="D">
+<p>37. Lower molars match with:</p>
+<select name="q37">
+<option value="">Choose answer</option>
+<option value="A">A. 3 roots</option>
+<option value="B">B. Variable roots</option>
+<option value="C">C. 1 root</option>
+<option value="D">D. 2 roots</option>
+</select>
+</div>
+
+<div class="question match" data-answer="B">
+<p>38. Third molars match with:</p>
+<select name="q38">
+<option value="">Choose answer</option>
+<option value="A">A. 3 roots</option>
+<option value="B">B. Variable roots</option>
+<option value="C">C. 1 root</option>
+<option value="D">D. 2 roots</option>
+</select>
+</div>
+
+<div class="question match" data-answer="B">
+<p>39. FDI first digit matches with:</p>
+<select name="q39">
+<option value="">Choose answer</option>
+<option value="A">A. Tooth position</option>
+<option value="B">B. Quadrant</option>
+</select>
+</div>
+
+<div class="question match" data-answer="A">
+<p>40. FDI second digit matches with:</p>
+<select name="q40">
+<option value="">Choose answer</option>
+<option value="A">A. Tooth position</option>
+<option value="B">B. Quadrant</option>
+</select>
+</div>
+
+<div class="question match" data-answer="D">
+<p>41. Mesial matches with:</p>
+<select name="q41">
+<option value="">Choose answer</option>
+<option value="A">A. Toward tongue</option>
+<option value="B">B. Away from midline</option>
+<option value="C">C. Toward cheeks</option>
+<option value="D">D. Toward midline</option>
+</select>
+</div>
+
+<div class="question match" data-answer="B">
+<p>42. Distal matches with:</p>
+<select name="q42">
+<option value="">Choose answer</option>
+<option value="A">A. Toward tongue</option>
+<option value="B">B. Away from midline</option>
+<option value="C">C. Toward cheeks</option>
+<option value="D">D. Toward midline</option>
+</select>
+</div>
+
+<div class="question match" data-answer="C">
+<p>43. Buccal matches with:</p>
+<select name="q43">
+<option value="">Choose answer</option>
+<option value="A">A. Toward tongue</option>
+<option value="B">B. Away from midline</option>
+<option value="C">C. Toward cheeks</option>
+<option value="D">D. Toward midline</option>
+</select>
+</div>
+
+<div class="question match" data-answer="A">
+<p>44. Lingual matches with:</p>
+<select name="q44">
+<option value="">Choose answer</option>
+<option value="A">A. Toward tongue</option>
+<option value="B">B. Away from midline</option>
+<option value="C">C. Toward cheeks</option>
+<option value="D">D. Toward midline</option>
+</select>
+</div>
+
+<button type="button" onclick="checkAnswers()">Submit Quiz</button>
+<button type="button" onclick="resetQuiz()">Reset</button>
+
+<div id="result"></div>
+</form>
+</div>
+
+<script>
+function checkAnswers() {
+    let questions = document.querySelectorAll('.question');
+    let score = 0;
+    let total = questions.length;
+
+    questions.forEach((q, index) => {
+        let correct = q.getAttribute('data-answer');
+        let selected = "";
+
+        if (q.classList.contains('match')) {
+            selected = q.querySelector('select').value;
+        } else {
+            let checked = q.querySelector('input[type="radio"]:checked');
+            selected = checked ? checked.value : "";
+        }
+
+        q.classList.remove('correct', 'wrong');
+
+        if (selected === correct) {
+            score++;
+            q.classList.add('correct');
+        } else {
+            q.classList.add('wrong');
+        }
+    });
+
+    document.getElementById('result').innerHTML =
+        "Your Score: " + score + " / " + total + "<br>" +
+        "Percentage: " + Math.round((score / total) * 100) + "%";
+}
+
+function resetQuiz() {
+    document.getElementById("quizForm").reset();
+    document.querySelectorAll(".question").forEach(q => {
+        q.classList.remove("correct", "wrong");
+    });
+    document.getElementById("result").innerHTML = "";
+}
+</script>
+
+</body>
+</html>
